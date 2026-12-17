@@ -1,0 +1,9 @@
+*.log
+*.bak
+*.swp
+__pycache__/
+.pytest_cache/
+dist/
+build/
+.DS_Store
+Thumbs.db
